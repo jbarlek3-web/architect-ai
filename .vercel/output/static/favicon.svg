@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#111415"/>
+  <!-- blueprint grid mark -->
+  <path fill="none" stroke="#0052fe" stroke-width="2.5" d="M16 28h20M16 38h20M16 48h12"/>
+  <path fill="none" stroke="#0052fe" stroke-width="2.5" d="M16 22v32M26 22v32"/>
+  <!-- geometric building -->
+  <rect x="40" y="22" width="22" height="56" fill="#0052fe"/>
+  <rect x="62" y="40" width="22" height="38" fill="#0052fe"/>
+  <rect x="44" y="32" width="14" height="5" fill="#111415"/>
+  <rect x="44" y="44" width="14" height="5" fill="#111415"/>
+  <rect x="44" y="56" width="14" height="5" fill="#111415"/>
+  <rect x="66" y="48" width="14" height="5" fill="#111415"/>
+  <rect x="66" y="60" width="14" height="5" fill="#111415"/>
+  <!-- signal pip -->
+  <rect x="78" y="12" width="10" height="10" rx="2" fill="#3ce36a"/>
+</svg>
