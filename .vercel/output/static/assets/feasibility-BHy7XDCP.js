@@ -1,1 +1,0 @@
-import{i as e}from"./react-vendor-Cn4oaFs-.js";import{t}from"./WorldView-BG1fNdnF.js";var n=e(),r=()=>(0,n.jsx)(t,{view:`feasibility`});export{r as component};

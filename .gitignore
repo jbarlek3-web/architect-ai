@@ -1,5 +1,13 @@
 node_modules/
 .project_id
 .github_repo
+.node_modules.lock
 .env
 .env.*
+.vercel/
+screenshots/
+.data/
+artifacts/
+.grok/
+dist/
+*.log
