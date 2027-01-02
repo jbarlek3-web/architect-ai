@@ -162,7 +162,7 @@ function Pin({
   lat,
   grid,
   color = "#69ff87",
-  emissive = "#3ce36a",
+  emissive = "#d9a441",
 }: {
   lng: number;
   lat: number;
@@ -180,7 +180,7 @@ function Pin({
       </mesh>
       <mesh position={[0, 40, 0]}>
         <coneGeometry args={[10, 36, 8]} />
-        <meshStandardMaterial color="#0052fe" emissive="#0052fe" emissiveIntensity={0.4} />
+        <meshStandardMaterial color="#22c8e5" emissive="#22c8e5" emissiveIntensity={0.4} />
       </mesh>
     </group>
   );

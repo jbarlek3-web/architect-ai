@@ -116,7 +116,7 @@ function VacantLot({ selected, onSelect }: { selected: boolean; onSelect: () => 
           [-6, 0.08, 9],
           [-6, 0.08, -9],
         ]}
-        color={selected ? "#3ce36a" : "#0052fe"}
+        color={selected ? "#d9a441" : "#22c8e5"}
       />
       {[
         [-6, -9],
@@ -128,7 +128,7 @@ function VacantLot({ selected, onSelect }: { selected: boolean; onSelect: () => 
           <boxGeometry args={[0.18, 1.4, 0.18]} />
           <meshStandardMaterial
             color="#c6c6c9"
-            emissive={selected ? "#3ce36a" : "#0052fe"}
+            emissive={selected ? "#d9a441" : "#22c8e5"}
             emissiveIntensity={0.6}
           />
         </mesh>
@@ -235,7 +235,7 @@ function Fourplex({ selected, onSelect }: { selected: boolean; onSelect: () => v
           [-11, 0.12, 11],
           [-11, 0.12, -11],
         ]}
-        color={selected ? "#3ce36a" : "#0052fe"}
+        color={selected ? "#d9a441" : "#22c8e5"}
       />
     </group>
   );
@@ -321,9 +321,9 @@ function Scene({
         <orthographicCamera attach="shadow-camera" args={[-80, 80, 80, -80, 1, 200]} />
       </directionalLight>
       <directionalLight position={[-50, 30, -20]} intensity={0.35} color="#7ea0d0" />
-      <pointLight position={[2, 8, 6]} intensity={selected === "central" ? 6 : 1.4} color="#3ce36a" distance={30} />
+      <pointLight position={[2, 8, 6]} intensity={selected === "central" ? 6 : 1.4} color="#d9a441" distance={30} />
       <pointLight position={[36, 8, -22]} intensity={selected === "elm" ? 6 : 1.4} color="#b7c4ff" distance={28} />
-      <pointLight position={[-30, 10, 26]} intensity={selected === "highland" ? 8 : 2} color="#0052fe" distance={36} />
+      <pointLight position={[-30, 10, 26]} intensity={selected === "highland" ? 8 : 2} color="#22c8e5" distance={36} />
 
       <Ground />
       {gis ? <gridHelper args={[200, 50, "#3d6ad4", "#2a3138"]} position={[0, 0.01, 0]} /> : null}

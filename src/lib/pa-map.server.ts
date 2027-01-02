@@ -395,7 +395,7 @@ async function queryViewportLive(input: {
       ...polysFrom(sodaMuni, ["municipal1", "MUNICIPAL1"], "#8f9194"),
     ].slice(0, 90),
     parcels: polysFrom(parcelFeats, ["PIDN", "PIN"], "#69ff87"),
-    zoning: polysFrom(zoning, ["ZCODE", "ZNAME"], "#0052fe"),
+    zoning: polysFrom(zoning, ["ZCODE", "ZNAME"], "#22c8e5"),
     soils: polysFrom(soils, ["MUSYM"], "#7a5a32"),
     flood: polysFrom(
       flood.filter((f) => pick(f.attributes, ["SFHA_TF"]) === "T" || /A|V/.test(pick(f.attributes, ["FLD_ZONE"]) ?? "")),

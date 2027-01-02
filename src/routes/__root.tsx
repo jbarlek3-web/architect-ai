@@ -13,14 +13,14 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: APP_NAME },
-      { name: "theme-color", content: "#111415" },
-      { name: "description", content: "Institutional real-estate intelligence — 3D district, PA map, premier DD / feasibility / risk reports, and AI concierge." },
+      { name: "theme-color", content: "#060d18" },
+      { name: "description", content: "Architect AI — institutional real estate intelligence. 3D districts, underwriting, and PA data: 3D district explorer, PA map diligence, DD / feasibility / risk reports, and AI concierge." },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
       { rel: "stylesheet", href: appCss },
       { rel: "manifest", href: "/__grok/manifest.webmanifest" },
-      { rel: "apple-touch-icon", href: "/__grok/icon-180.png" },
+      { rel: "apple-touch-icon", href: "/logo-mark.svg" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {

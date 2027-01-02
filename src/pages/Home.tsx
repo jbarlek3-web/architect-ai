@@ -41,9 +41,13 @@ export function Home() {
         gis={gis}
         precision={explorerMode === "precision"}
       />
-      <div className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none px-4">
-        <div className="glass-heavy pointer-events-auto p-6 md:p-10 rounded-2xl w-full max-w-4xl border border-hairline animate-fade-up">
+      <div className="absolute inset-0 z-20 flex items-start md:items-center justify-center pointer-events-none px-4 py-6 overflow-y-auto custom-scroll">
+        <div className="glass-heavy pointer-events-auto p-6 md:p-10 rounded-2xl w-full max-w-5xl border border-hairline animate-fade-up my-auto">
           <div className="text-center mb-8">
+            <img src="/logo-mark.svg" alt="Architect AI" className="mx-auto mb-4 h-24 w-24 md:h-28 md:w-28 rounded-2xl border border-hairline object-cover shadow-[0_0_48px_rgb(34_200_229/0.25)]" />
+            <p className="font-mono text-[11px] md:text-xs uppercase tracking-[0.28em] text-secondary mb-3">
+              3D Districts <span className="text-tertiary">•</span> Underwriting <span className="text-tertiary">•</span> PA Data
+            </p>
             <h1 className="font-display text-3xl md:text-5xl font-bold mb-3">What are you trying to solve?</h1>
             <p className="text-on-surface-variant max-w-2xl mx-auto">
               Select an objective, or type a Pennsylvania street address to underwrite from PASDA, FEMA MSC, USGS 3DEP, HUD GIS, FHFA, and FRED.
@@ -60,12 +64,12 @@ export function Home() {
                   }
                   nav({ to: pathForView(intent.view) });
                 }}
-                className={`group glass-panel rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:border-secondary-container border border-hairline transition-colors min-h-11 ${
-                  intent.id === "help" ? "bg-secondary-container/10" : ""
+                className={`group glass-panel rounded-xl p-5 flex flex-col items-start gap-4 text-left hover:border-secondary-container/70 hover:-translate-y-0.5 hover:shadow-[0_10px_28px_rgb(34_200_229/0.15)] border border-hairline transition-all min-h-11 ${
+                  intent.id === "help" ? "bg-secondary-container/10 border-tertiary/40" : ""
                 }`}
               >
-                <div className="w-10 h-10 rounded-lg bg-surface-container-highest/80 flex items-center justify-center border border-hairline group-hover:bg-secondary-container/20">
-                  <Icon name={intent.icon} className="text-on-surface-variant group-hover:text-secondary-container" />
+                <div className="w-10 h-10 rounded-lg bg-surface-container-highest/80 flex items-center justify-center border border-hairline group-hover:bg-secondary-container/15">
+                  <Icon name={intent.icon} className="text-secondary group-hover:text-tertiary-fixed" />
                 </div>
                 <span className="font-medium">{intent.label}</span>
               </button>
@@ -83,7 +87,7 @@ export function Home() {
               <input
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                className="w-full bg-surface-container-lowest/40 border border-hairline rounded-lg py-4 pl-12 pr-4 outline-none focus:border-secondary-container text-on-surface"
+                className="w-full bg-surface-container-lowest/40 border border-hairline rounded-lg py-4 pl-12 pr-4 outline-none focus:border-secondary-container focus:ring-2 focus:ring-secondary-container/30 text-on-surface"
                 placeholder="PA address — e.g. 508 Main St, Harrisburg, PA 17101"
               />
             </div>

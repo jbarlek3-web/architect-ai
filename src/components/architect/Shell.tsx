@@ -67,8 +67,16 @@ export function Shell() {
           <button className="md:hidden text-on-surface-variant p-2 min-h-11 min-w-11" onClick={() => setMobileNav((v) => !v)}>
             <Icon name="menu" />
           </button>
-          <Link to="/" className="font-display text-xl md:text-3xl font-bold tracking-tight truncate text-on-surface">
-            ARCHITECT AI
+          <Link to="/" className="flex items-center gap-3 min-w-0" aria-label="Architect AI home">
+            <img src="/logo-mark.svg" alt="" className="h-9 w-9 md:h-11 md:w-11 rounded-lg border border-hairline object-cover shrink-0" />
+            <span className="leading-none">
+              <span className="font-display text-lg md:text-2xl font-bold tracking-tight text-on-surface whitespace-nowrap">
+                ARCHITECT <span className="text-secondary-container">AI</span>
+              </span>
+              <span className="hidden xl:block mt-1 font-mono text-[10px] uppercase tracking-[0.18em] text-on-surface-variant">
+                Institutional Real Estate Intelligence
+              </span>
+            </span>
           </Link>
           <nav className="hidden md:flex items-center gap-6 pt-1">
             {TOP.map((item) => {
@@ -79,7 +87,7 @@ export function Shell() {
                   to={item.to}
                   className={`text-sm pb-1 border-b-2 transition-colors ${
                     active
-                      ? "text-secondary-container border-secondary-container font-semibold"
+                      ? "text-secondary border-tertiary font-semibold"
                       : "text-on-surface-variant border-transparent hover:text-primary"
                   }`}
                 >
@@ -110,7 +118,7 @@ export function Shell() {
           >
             <Icon name="settings" />
           </button>
-          <div className="w-8 h-8 rounded-full overflow-hidden border border-hairline ml-1 bg-surface-container-highest">
+          <div className="hidden sm:block w-8 h-8 rounded-full overflow-hidden border border-hairline ml-1 bg-surface-container-highest shrink-0">
             <div className="w-full h-full bg-linear-to-br from-secondary-container to-surface-container-highest" />
           </div>
         </div>
@@ -123,12 +131,10 @@ export function Shell() {
           }`}
         >
           <div className="px-6 pb-4 border-b border-hairline flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg border border-hairline bg-surface-container-highest flex items-center justify-center">
-              <Icon name="bot" className="text-secondary-container" />
-            </div>
+            <img src="/logo-mark.svg" alt="" className="w-11 h-11 rounded-lg border border-hairline object-cover" />
             <div>
               <div className="text-sm font-semibold">AI Concierge</div>
-              <div className="text-xs text-tertiary">Ready to analyze</div>
+              <div className="text-xs text-secondary">Ready to analyze</div>
             </div>
           </div>
           <nav className="flex-1 flex flex-col gap-1 px-2 pt-4">
@@ -168,7 +174,7 @@ export function Shell() {
           <div className="px-4 mt-auto">
             <button
               onClick={startAnalysis}
-              className="w-full bg-secondary-container text-on-secondary-container font-mono text-xs py-3 rounded-lg hover:bg-accent-hover flex items-center justify-center gap-2 min-h-11"
+              className="w-full bg-tertiary text-[#201503] font-mono text-xs font-semibold py-3 rounded-lg hover:bg-tertiary-fixed flex items-center justify-center gap-2 min-h-11"
             >
               <Icon name="analytics" size={18} />
               Start Analysis
@@ -183,8 +189,8 @@ export function Shell() {
 
       {!onMap && !pathname.startsWith("/diligence") && !pathname.startsWith("/operations") ? (
         <footer className="no-print hidden lg:flex flex-col items-start gap-1 fixed bottom-6 left-4 md:left-72 z-20 glass-panel rounded-lg px-4 py-3 pointer-events-none">
-          <div className="font-mono text-xs uppercase tracking-widest text-tertiary font-semibold">
-            © 2026 Precision Intelligence
+          <div className="font-mono text-xs uppercase tracking-widest text-secondary font-semibold">
+            © 2026 Architect AI
           </div>
           <div className="font-mono text-xs text-on-surface-variant">Lat: {coordLat.toFixed(4)}° N</div>
           <div className="font-mono text-xs text-on-surface-variant">Long: {Math.abs(coordLng).toFixed(4)}° W</div>

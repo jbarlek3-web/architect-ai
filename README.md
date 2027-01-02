@@ -1,3 +1,5 @@
+<p align="center"><img src="public/logo.svg" alt="Architect AI — Institutional Real Estate Intelligence" width="360" /></p>
+
 # Architect AI
 
 Land and multifamily underwriting desk with a live 3D district, Pennsylvania map diligence, and PASDA / FEMA / USGS / HUD / FRED feeds.
